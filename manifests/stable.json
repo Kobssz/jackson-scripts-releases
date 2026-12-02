@@ -1,0 +1,9 @@
+{
+  "version": "0.1.1",
+  "channel": "stable",
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.1/JacksonScriptsSetup.exe",
+  "sha256": "f953487fe9e5a9c167035899f66a76303a1155192c07dbaf6bf3bef6d6ff4365",
+  "size": 67601607,
+  "mandatory": false,
+  "notes": "Ícone do Jackson Scripts Pro atualizado nos atalhos, no menu Iniciar e após a instalação."
+}
