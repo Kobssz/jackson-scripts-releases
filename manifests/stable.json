@@ -1,9 +1,9 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "channel": "stable",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.1/JacksonScriptsSetup.exe",
-  "sha256": "f953487fe9e5a9c167035899f66a76303a1155192c07dbaf6bf3bef6d6ff4365",
-  "size": 67601607,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.2/JacksonScriptsSetup.exe",
+  "sha256": "cbe0f090a74edf077bea50a16773dc2a97a37ba784eba5ed58291e64e7f9de2c",
+  "size": 67608931,
   "mandatory": false,
-  "notes": "Ícone do Jackson Scripts Pro atualizado nos atalhos, no menu Iniciar e após a instalação."
+  "notes": "Nova aba Ferramentas com bitmap RGB/CMYK em 300 dpi, inversão de cores em vetores e imagens, conexão com CorelDRAW mais robusta e ícone corrigido após a instalação."
 }
