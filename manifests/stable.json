@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "channel": "stable",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.2/JacksonScriptsSetup.exe",
-  "sha256": "cbe0f090a74edf077bea50a16773dc2a97a37ba784eba5ed58291e64e7f9de2c",
-  "size": 67608931,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.3/JacksonScriptsSetup.exe",
+  "sha256": "bb3fa50a1de37d3b1dda7c3ded52ce225eaff3b57d363ffdfbe7c5021545a681",
+  "size": 67621330,
   "mandatory": false,
-  "notes": "Nova aba Ferramentas com bitmap RGB/CMYK em 300 dpi, inversão de cores em vetores e imagens, conexão com CorelDRAW mais robusta e ícone corrigido após a instalação."
+  "notes": "Ferramentas de texto aprimoradas, presets de serigrafia, encaixes reutilizáveis com rotação, modelos e propriedades entre PowerClips, abertura rápida de arquivo de encaixes e conexão com CorelDRAW mais robusta."
 }
