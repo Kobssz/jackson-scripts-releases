@@ -2,11 +2,11 @@
   "version": "0.1.4",
   "channel": "stable",
   "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.4/JacksonScriptsSetup.exe",
-  "sha256": "f236af4b1aa2ce8451a5fdc789d729bc6e9ff1d73c0419d2b84f36d7d3e3984a",
-  "size": 67677938,
+  "sha256": "2b73402c9b59298ca9bcc644daf5bf3ab34a212f575e1965db430dddacba7c46",
+  "size": 67668458,
   "mandatory": false,
   "notes": "Nova aba Pastas com atalhos personalizados e criação rápida de pastas. Atualização automática silenciosa pelo próprio aplicativo. Licenciamento online e manifestos assinados.",
-  "signed_at": 1796659877,
+  "signed_at": 1796660070,
   "key_id": "jackson-ed25519-v1",
-  "signature": "DJ9wMGd8j3XtigGcPvrm3b_MI5Nj9TctRhwUrZ5JKOnehaooaAB3nmk3HTwBMgT4L9hrcSbZkZqj13SFPucJBw=="
+  "signature": "J4Yr4jYFpPM1DfCJq4h6eJ9eg_XXh-RKeeFyL-67fvT_SSs0V3WS6XSbjydh89bkJyZOBsI1oPyfOo2BD31NDw=="
 }
