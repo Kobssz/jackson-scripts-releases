@@ -1,9 +1,12 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "channel": "stable",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.3/JacksonScriptsSetup.exe",
-  "sha256": "bb3fa50a1de37d3b1dda7c3ded52ce225eaff3b57d363ffdfbe7c5021545a681",
-  "size": 67621330,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.4/JacksonScriptsSetup.exe",
+  "sha256": "f236af4b1aa2ce8451a5fdc789d729bc6e9ff1d73c0419d2b84f36d7d3e3984a",
+  "size": 67677938,
   "mandatory": false,
-  "notes": "Ferramentas de texto aprimoradas, presets de serigrafia, encaixes reutilizáveis com rotação, modelos e propriedades entre PowerClips, abertura rápida de arquivo de encaixes e conexão com CorelDRAW mais robusta."
+  "notes": "Nova aba Pastas com atalhos personalizados e criação rápida de pastas. Atualização automática silenciosa pelo próprio aplicativo. Licenciamento online e manifestos assinados.",
+  "signed_at": 1796659877,
+  "key_id": "jackson-ed25519-v1",
+  "signature": "DJ9wMGd8j3XtigGcPvrm3b_MI5Nj9TctRhwUrZ5JKOnehaooaAB3nmk3HTwBMgT4L9hrcSbZkZqj13SFPucJBw=="
 }
