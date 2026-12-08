@@ -1,12 +1,12 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "channel": "test",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.6-test/JacksonScriptsSetup.exe",
-  "sha256": "2cf3e2235509a175a146032d3e3da62b24d31e6c888ee4e155f306a46fe7212c",
-  "size": 68528584,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.7-test/JacksonScriptsSetup.exe",
+  "sha256": "74bebf6ebc6fb457bf0dda9e3d1b2bb16e36c12d820cc8ead35ab1ee16f75f41",
+  "size": 68510776,
   "mandatory": true,
-  "notes": "Novo catálogo de matrizes para sublimação com arquivo-mestre do Corel, tamanhos ordenados e quantidades por grade; atualização obrigatória direcionada à página de Configurações com instalação direta.",
-  "signed_at": 1796726643,
+  "notes": "Restaura o fluxo anterior da Sublimação com copiar/aplicar encaixe, posição, propriedades e PowerClip; corrige o botão Verificar Atualização; atualização obrigatória bloqueia o aplicativo até baixar e iniciar a instalação.",
+  "signed_at": 1796745425,
   "key_id": "jackson-ed25519-v1",
-  "signature": "QVbNl1GsEQCMicAss8CiK_SHPONA-KtnLgnI2W2TgNZ6crBxzlFN7gNhJWjqstvdwYcldj3uJDC5dbMZzWnPDQ=="
+  "signature": "fEGt6jfotXjNyjoWv1lp-kdfFlIf8SkyyZOo4qJj7XC2Xoz4DNT2TYMuDAk123ty2Bep_RPFA2xzU1QUhdCaCQ=="
 }
