@@ -1,12 +1,12 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "channel": "test",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.5-test/JacksonScriptsSetup.exe",
-  "sha256": "e571abc9104ca0efc5e37ffbf425e9660bfac73fc292fd56337df21352e59bcd",
-  "size": 68521864,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.6-test/JacksonScriptsSetup.exe",
+  "sha256": "2cf3e2235509a175a146032d3e3da62b24d31e6c888ee4e155f306a46fe7212c",
+  "size": 68528584,
   "mandatory": true,
-  "notes": "Barra fixa reorganizada; criação rápida de pastas; Photoshop retorna ao Corel; rasterização automática com Vector Magic; atualização obrigatória ao iniciar.",
-  "signed_at": 1796690967,
+  "notes": "Novo catálogo de matrizes para sublimação com arquivo-mestre do Corel, tamanhos ordenados e quantidades por grade; atualização obrigatória direcionada à página de Configurações com instalação direta.",
+  "signed_at": 1796726643,
   "key_id": "jackson-ed25519-v1",
-  "signature": "aA-PY1gpQT5OIcOOATy3c9VZJfOLQiHh2xAYuzNDCcyufSFQLT2Ddb4eZfEctRpYtXOpx4n8_YEtVdrZqB0dBw=="
+  "signature": "QVbNl1GsEQCMicAss8CiK_SHPONA-KtnLgnI2W2TgNZ6crBxzlFN7gNhJWjqstvdwYcldj3uJDC5dbMZzWnPDQ=="
 }
