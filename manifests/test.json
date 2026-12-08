@@ -1,0 +1,12 @@
+{
+  "version": "0.1.5",
+  "channel": "test",
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.5-test/JacksonScriptsSetup.exe",
+  "sha256": "e571abc9104ca0efc5e37ffbf425e9660bfac73fc292fd56337df21352e59bcd",
+  "size": 68521864,
+  "mandatory": true,
+  "notes": "Barra fixa reorganizada; criação rápida de pastas; Photoshop retorna ao Corel; rasterização automática com Vector Magic; atualização obrigatória ao iniciar.",
+  "signed_at": 1796690967,
+  "key_id": "jackson-ed25519-v1",
+  "signature": "aA-PY1gpQT5OIcOOATy3c9VZJfOLQiHh2xAYuzNDCcyufSFQLT2Ddb4eZfEctRpYtXOpx4n8_YEtVdrZqB0dBw=="
+}
