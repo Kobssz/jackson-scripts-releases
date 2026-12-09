@@ -1,12 +1,12 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "channel": "test",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.7-test/JacksonScriptsSetup.exe",
-  "sha256": "74bebf6ebc6fb457bf0dda9e3d1b2bb16e36c12d820cc8ead35ab1ee16f75f41",
-  "size": 68510776,
-  "mandatory": true,
-  "notes": "Restaura o fluxo anterior da Sublimação com copiar/aplicar encaixe, posição, propriedades e PowerClip; corrige o botão Verificar Atualização; atualização obrigatória bloqueia o aplicativo até baixar e iniciar a instalação.",
-  "signed_at": 1796745425,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.8-test/JacksonScriptsSetup.exe",
+  "sha256": "755449106ddf40a020a35c4076997749ee426afbcffe59cb2310438aea8cd4bc",
+  "size": 68522800,
+  "mandatory": false,
+  "notes": "Novo modulo independente de Gabaritos por Tamanho na Sublimacao; RGB e CMYK agora percorrem selecoes e grupos completos; novo zero de rotacao sem mover o objeto; ajustes na barra fixa, texto em uma linha, modo recolhido e atualizador.",
+  "signed_at": 1796777613,
   "key_id": "jackson-ed25519-v1",
-  "signature": "fEGt6jfotXjNyjoWv1lp-kdfFlIf8SkyyZOo4qJj7XC2Xoz4DNT2TYMuDAk123ty2Bep_RPFA2xzU1QUhdCaCQ=="
+  "signature": "cWMOh6ko5yYdVb4WIxDoI2HRcRyDZpUJoARiq6ynOsLb05IzZ9JfGm8QDsSOJAnjOX0zDHj3LQGbzyNKLn22Dw=="
 }
