@@ -1,12 +1,12 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "channel": "test",
-  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.8-test/JacksonScriptsSetup.exe",
-  "sha256": "755449106ddf40a020a35c4076997749ee426afbcffe59cb2310438aea8cd4bc",
-  "size": 68522800,
+  "download_url": "https://github.com/Kobssz/jackson-scripts-releases/releases/download/v0.1.9-test/JacksonScriptsSetup.exe",
+  "sha256": "724fc622d4fcba010d6a1ac42117da6fec0612683fad2017300681df598c7e57",
+  "size": 68533415,
   "mandatory": false,
-  "notes": "Novo modulo independente de Gabaritos por Tamanho na Sublimacao; RGB e CMYK agora percorrem selecoes e grupos completos; novo zero de rotacao sem mover o objeto; ajustes na barra fixa, texto em uma linha, modo recolhido e atualizador.",
-  "signed_at": 1796777613,
+  "notes": "Modo recolhido agora mantem as ferramentas de imagem e os atalhos de pastas, com altura ajustada conforme a quantidade; configuracoes do usuario passam a ser preservadas fora da pasta do instalador; alertas e mensagens seguem o tema do programa; impede abrir duas instancias ao mesmo tempo.",
+  "signed_at": 1796899343,
   "key_id": "jackson-ed25519-v1",
-  "signature": "cWMOh6ko5yYdVb4WIxDoI2HRcRyDZpUJoARiq6ynOsLb05IzZ9JfGm8QDsSOJAnjOX0zDHj3LQGbzyNKLn22Dw=="
+  "signature": "ECEDxPaH-tyPvL1UTsEP5RSAxZf_vnZu48m6Caidk4ZOUWZVPnR8cRTEYfQfTESsGcB2agQWa1AbFHu69l79DA=="
 }
